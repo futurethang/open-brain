@@ -1,0 +1,13 @@
+[project]
+id = "" # Fill in after `supabase link`
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+
+[db]
+port = 54322
+
+[functions]
+verify_jwt = false  # Functions handle their own auth

@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.local
+.env.production
+
+# Supabase local
+.supabase/
+
+# Node
+node_modules/
+.npm/
+
+# Deno
+.deno/
+
+# Backups (don't commit encrypted backups to repo)
+backups/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Migration exports (large files)
+*.enex
+*.mbox
+exports/
